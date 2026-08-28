@@ -2,7 +2,7 @@
 
 Public Privacy Policy, Terms of Use, and Support for **TANK ’84** (App Store HTTPS URLs).
 
-This repository is independent of the private game source and of other AVI-CA apps.
+Publisher: AviLab. This repository is independent of the private game source and of other AviLab apps.
 
 Live:
 
