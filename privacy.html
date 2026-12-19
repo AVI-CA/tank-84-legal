@@ -51,47 +51,51 @@
     </nav>
     <article class="card">
       <h1>Privacy Policy for TANK ’84</h1>
-      <p class="meta">Last updated: 27 August 2026<br>Publisher: AviLab</p>
+      <p class="meta">Last updated: 19 December 2026<br>Operator: Andrii Ihnatkin, an individual operating under the AviLab brand</p>
 
-      <p>TANK ’84 (“the Game”) is published by AviLab. This policy explains what the Game does and does not do with information. It is written for players and for App Store review.</p>
+      <p>This policy explains how TANK ’84 (“the Game”) handles information. The operator is <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong> (“we”, “us”). AviLab is a brand name, not a corporation or separate legal entity. Contact: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
 
       <h2>1. Short version</h2>
-      <p>We do not run our own accounts, ads, analytics, or tracking. High scores live on your device. Nearby play stays on the local network. Optional Game Center is Apple’s service, not ours.</p>
+      <p>We do not operate a game server. We do not collect TANK ’84 data on servers controlled by the operator. The Game does not use operator-run accounts, ads, or analytics. High scores, campaign continue, and the pilot logbook are stored on your device. Play versus the computer is offline. Nearby play stays on the local network. Optional Game Center is Apple’s service, not ours. The Game contains an optional StoreKit purchase that unlocks the full game, subject to availability in your App Store region. We do not receive your card number.</p>
 
       <h2>2. Information we process</h2>
       <ul>
-        <li><strong>High-score table:</strong> name initials, score, stage, and player count are stored in on-device settings (UserDefaults). They are not uploaded to our servers — we do not operate a game server.</li>
-        <li><strong>Nearby two-player:</strong> if you Host or Join, the Game uses Apple Multipeer Connectivity and Bonjour on the local Wi-Fi / peer network to exchange live match state. That traffic does not go through our computers. Your device name may be visible to the other phone in the room.</li>
-        <li><strong>Game Center (optional):</strong> if you choose Game Center sign-in or matchmaking, Apple processes your Game Center identity under Apple’s privacy policy. We do not receive your Apple ID password.</li>
+        <li><strong>Play versus the computer:</strong> Offline. Nothing is sent over the network for that mode.</li>
+        <li><strong>High-score table:</strong> name initials, score, stage, and player count are stored in on-device settings (UserDefaults). They are not uploaded to servers controlled by the operator.</li>
+        <li><strong>Pilot logbook:</strong> callsign (three letters), chosen avatar id, best score, best stage, sortie count, last 1P/2P mode, and a short local tape of recent sorties (stage, score, 1P/2P) are stored in on-device settings (UserDefaults). They are not uploaded to servers controlled by the operator.</li>
+        <li><strong>Campaign continue:</strong> stage, score, lives, and stars for a 1 PLAYER run are stored in on-device settings so you can resume later. This is not uploaded to servers controlled by the operator. Two-player Nearby matches are not saved.</li>
+        <li><strong>Nearby two-player:</strong> if you Host or Join, the Game uses Apple Multipeer Connectivity and Bonjour (service type tank84) on the local network to exchange live match state. Internet is not required. The Game asks for Local Network access for this. The app’s Info.plist also declares Bluetooth because Multipeer may browse over BLE. Match traffic stays between the two devices. We do not receive it on servers controlled by the operator. Your device name may be visible to the other phone in the room.</li>
+        <li><strong>Game Center (optional):</strong> if you choose Game Center sign-in or matchmaking, Apple processes your Game Center identity under Apple’s privacy policy. When Game Center is available and you are signed in, the Game can submit high scores to the Game Center leaderboard. Apple processes and retains that leaderboard information under Apple’s systems and policies. We do not control Apple’s processing or retention of Game Center data, and we do not receive your Apple ID password. Nearby play does not need Game Center.</li>
+        <li><strong>Optional full-game unlock:</strong> the Game contains an optional StoreKit purchase that unlocks the full game, subject to availability in your App Store region. Whether the product is offered, and its price, depends on the App Store listing. Apple processes the purchase. We do not receive your card number.</li>
         <li><strong>Audio / haptics:</strong> stay on device.</li>
       </ul>
 
       <h2>3. What we do not collect</h2>
-      <p>We do not collect email, phone number, precise location, contacts, photos, payment card data, or advertising IDs. We do not use third-party ad networks or analytics SDKs. We do not track you across other companies’ apps or websites.</p>
+      <p>We do not collect email, phone number, precise location, contacts, photos, payment card data, or advertising identifiers for our own records. The Game does not use operator-run accounts, ads, or analytics. We do not sell player data. We do not track you across other companies’ apps or websites. Apple’s handling of Game Center, the App Store, or the device is Apple’s processing, not processing on servers controlled by the operator.</p>
 
       <h2>4. Children</h2>
-      <p>The Game is a general-audience arcade. We do not knowingly collect personal information from children. Nearby play should be used with people you are with in the same room.</p>
+      <p>The Game is not directed at children under 13. We do not knowingly collect personal information from children under 13 on servers controlled by the operator. Versus-computer play does not use Game Center. Nearby play is local and should be used with people you are with in the same room. Optional Game Center matchmaking is Apple’s service.</p>
 
       <h2>5. Retention and deletion</h2>
-      <p>Local high scores remain until you delete the Game or clear the app’s data. Uninstalling the Game removes that local table. Nearby sessions end when you leave the match or disconnect.</p>
+      <p>Local high scores, campaign continue, and the pilot logbook remain until you delete them, clear the Game’s data, or remove the Game, subject to operating-system behavior and any backups. Uninstalling the Game does not guarantee deletion of every copy. Scores already submitted to Game Center may remain subject to Apple’s systems and policies. Nearby sessions end when you leave the match or disconnect. This page does not state an Apple retention period.</p>
 
       <h2>6. Sharing</h2>
-      <p>We do not sell data. We do not share player data with advertisers. Apple may process Game Center and device data as described in Apple’s policies when you use those system features.</p>
+      <p>We do not sell data. We do not share player data with advertisers. Apple may process Game Center, App Store, and device data under Apple’s policies when you use those system features.</p>
 
       <h2>7. Your choices</h2>
       <ul>
         <li>Do not use Nearby or Game Center if you do not want those system features.</li>
         <li>iOS Settings lets you control Local Network permission used for Nearby play.</li>
-        <li>Delete the app to erase local scores stored by the Game.</li>
+        <li>You can sign out of Game Center in iOS Settings. Signing out or removing the Game does not by itself delete scores Apple already holds.</li>
       </ul>
 
       <h2>8. Changes</h2>
-      <p>If this policy changes, we will update the date above and this public web page. Continued use after an update means you accept the revised policy.</p>
+      <p>If this policy changes, we will update the date above and this public web page. Continued use alone does not make every update binding where the law requires a different form of notice.</p>
 
       <h2>9. Contact</h2>
-      <p>Publisher: AviLab</p>
+      <p>Operator: Andrii Ihnatkin, an individual operating under the AviLab brand</p>
       <p>Email: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a></p>
-      <p>Studio: <a href="https://avi-ca.github.io/avilab/">https://avi-ca.github.io/avilab/</a></p>
+      <p>Studio site: <a href="https://avi-ca.github.io/avilab/">https://avi-ca.github.io/avilab/</a></p>
       <p>Public page: <a href="https://avi-ca.github.io/tank-84-legal/">https://avi-ca.github.io/tank-84-legal/</a></p>
     </article>
   </main>
